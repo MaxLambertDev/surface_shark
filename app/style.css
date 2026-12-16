@@ -19,3 +19,12 @@ a:not(.button):not(.card){text-decoration-thickness:1px;text-underline-offset:4p
 @media(max-width:380px){.glass-nav{padding:8px}.glass-nav .logo{width:105px}.glass-nav .header-cta{font-size:12px;padding:10px 8px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
 @supports not (height:calc-size(auto,size)){.faq details::details-content,.faq details[open]::details-content{height:auto}}
+/* Regional coverage and service illustrations */
+.icon{display:inline-block;width:24px;height:24px;flex:none;vertical-align:middle}
+.symbol .icon{width:32px;height:32px;transition:transform var(--motion-duration) var(--motion-ease),color var(--motion-duration) var(--motion-ease)}
+.service:hover .symbol .icon{transform:translateY(-2px);color:#0b2d6b}
+.menu-icon{width:19px;height:19px;vertical-align:middle;margin-left:6px}
+.strip .wrap{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;column-gap:18px;row-gap:5px}.strip .wrap span{margin:0;color:inherit}.strip i{width:5px;height:5px;border-radius:50%;background:#77c8ff;flex:none}
+.coverage{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,70px);align-items:center;padding:clamp(25px,5vw,64px);border:1px solid #d8e8f6;border-radius:24px;background:#f1f8ff}.coverage-copy p{max-width:590px}.coverage-list{background:#fff;border:1px solid #dbe8f5;border-radius:18px;padding:clamp(20px,3vw,34px);box-shadow:0 12px 30px #0b2d6b0b}.coverage-list-title{display:flex;align-items:center;gap:14px;padding-bottom:18px;border-bottom:1px solid #dbe8f5;color:var(--navy)}.coverage-list-title p{font-size:14px;margin:0}.coverage-pin{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:#e8f4ff;color:#0867b9;flex:none}.coverage-list ul{list-style:none;padding:16px 0 0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:2px 18px}.coverage-list li{min-width:0}.coverage-list li a,.coverage-list li span{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:8px 0;color:#183e67;font-size:14px;line-height:1.35}.coverage-list li a{font-weight:700}.coverage-list li .arrow{flex:none}.cta .button .icon{width:19px;height:19px;margin-right:5px}
+@media(max-width:850px){.coverage{grid-template-columns:1fr}.strip .wrap{column-gap:9px}}
+@media(max-width:380px){.coverage-list ul{grid-template-columns:1fr}.strip{font-size:10px;letter-spacing:.08em}}
