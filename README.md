@@ -16,3 +16,7 @@ Extract this folder to Desktop. Open PowerShell in the extracted folder, run `np
 - Build with `npm run build` and deploy with `npx wrangler deploy`. Wrangler serves the static export in `out/`; no Worker script or runtime environment variables are required.
 - Set `NEXT_PUBLIC_SITE_URL` to the confirmed public HTTPS origin in the Cloudflare **build** environment. Set `NEXT_PUBLIC_ENABLE_INDEXING=true` only after reviewing the site and confirming it is ready for indexing. Without both settings the site remains noindex, robots disallows crawling, and the sitemap is empty. Rebuild after changing either value.
 - Directory pages use trailing-slash URLs. Missing pages return the exported 404 page with a 404 status. No real lead submission is enabled.
+
+## Estimate API integration
+
+The form fields are usable, but submission is unavailable until a real backend is deployed. A future Worker endpoint (for example `/api/quote`) can receive the field values and deliver inquiries to a recipient or CRM. Validate input on the server, protect against abuse, and confirm delivery before displaying success. Route the endpoint to the Worker; the current static-assets-only configuration does not provide an API. Update the privacy policy for the actual data handling and test delivery and failure handling end to end before enabling submission.
